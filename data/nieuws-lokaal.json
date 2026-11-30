@@ -3,11 +3,11 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "UPfest Zaandam",
-    "url": "https://waarheen.deorkaan.nl/agenda/2026-11-29-upfest-zaandam/",
+    "titel": "Lichtjesavond in Zaandijk",
+    "url": "https://waarheen.deorkaan.nl/agenda/lichtjesavond-in-zaanstad-2/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-29T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-29T01:53:54.179Z",
+    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.772Z",
     "score": 12,
     "scoreToelichting": [
       "nabijheid (+4)",
@@ -20,11 +20,28 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "The Smiths Presumably",
-    "url": "https://waarheen.deorkaan.nl/agenda/the-smiths-presumably/",
+    "titel": "Zaandijker filmmiddag",
+    "url": "https://waarheen.deorkaan.nl/agenda/zaandijker-filmmiddag-3/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-29T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-29T01:53:54.178Z",
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "score": 11,
+    "scoreToelichting": [
+      "nabijheid (+4)",
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "De toekomst van ons Zaanse erfgoed",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-toekomst-van-ons-zaanse-erfgoed/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.772Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.1 dag(en) oud)"
@@ -36,14 +53,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Sherlock Holmes",
-    "url": "https://waarheen.deorkaan.nl/agenda/sherlock-holmes-2/",
+    "titel": "Beth & Flo",
+    "url": "https://waarheen.deorkaan.nl/agenda/beth-flo/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-29T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-29T01:53:54.178Z",
-    "score": 8,
+    "gepubliceerdOp": "2026-12-01T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.772Z",
+    "score": 7,
     "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
+      "recency (+7, evenement over 0.9 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -52,14 +69,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Klankbeleving in de Vermaning",
-    "url": "https://waarheen.deorkaan.nl/agenda/klankbeleving-in-de-vermaning-3/",
+    "titel": "Babel Cinema: Barbara Buser",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-barbara-buser/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-29T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-29T01:53:54.179Z",
-    "score": 8,
+    "gepubliceerdOp": "2026-12-01T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "score": 7,
     "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
+      "recency (+7, evenement over 0.9 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -68,14 +85,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Probieren Bierproefcafé",
-    "url": "https://waarheen.deorkaan.nl/agenda/probieren-bierproefcafe-20/",
+    "titel": "Nick Schilder",
+    "url": "https://waarheen.deorkaan.nl/agenda/nick-schilder/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-29T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-29T01:53:54.179Z",
-    "score": 8,
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "score": 7,
     "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
+      "recency (+7, evenement over 1.9 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -84,14 +101,62 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Luchtige lezingen in De Vuister",
-    "url": "https://waarheen.deorkaan.nl/agenda/luchtige-lezingen-in-de-vuister-5/",
+    "titel": "Een historische pakjesavond vol humor, muziek en romantiek",
+    "url": "https://waarheen.deorkaan.nl/agenda/een-historische-pakjesavond-vol-humor-muziek-en-romantiek/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-29T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-29T01:53:54.179Z",
-    "score": 8,
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "score": 7,
     "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Sinterklaas-Kerst Bingo",
+    "url": "https://waarheen.deorkaan.nl/agenda/sinterklaas-kerst-bingo/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.774Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Wintermarkt Kogerkerk",
+    "url": "https://waarheen.deorkaan.nl/agenda/wintermarkt-kogerkerk-2/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.774Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Romeo en Julia",
+    "url": "https://waarheen.deorkaan.nl/agenda/romeo-en-julia/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-03T00:00:00.000Z",
+    "opgehaaldOp": "2026-11-30T02:28:18.775Z",
+    "score": 6,
+    "scoreToelichting": [
+      "recency (+6, evenement over 2.9 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
