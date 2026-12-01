@@ -1,17 +1,58 @@
 [
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Lichtjesavond in Zaandijk",
-    "url": "https://waarheen.deorkaan.nl/agenda/lichtjesavond-in-zaanstad-2/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.772Z",
-    "score": 12,
+    "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+    "samenvatting": "De 44 Noord-Hollandse gemeenten bieden samen 14.142 opvangplekken voor asielzoekers aan voor de periode 2027 en 2028. Dat is 95 procent van de provinciale opgave van 14.905 plekken. Commissaris van de Koning Arthur van Dijk heeft het provinciaal verslag met deze gezamenlijke inzet gisteren aangeboden aan minister Van den Brink van Asiel en Migratie.",
+    "gepubliceerdOp": "2026-12-01T09:46:33.000Z",
+    "opgehaaldOp": "2026-12-01T09:45:04.757Z",
+    "score": 14,
     "scoreToelichting": [
+      "actualiteit (+3)",
+      "primeur/eerstehands bron (+3)",
+      "recency (+8, evenement over 0.0 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "ibabs-ingekomen-stukken",
+    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
+    "categorie": "lokaal",
+    "titel": "Kennisgeving gemeenteraad Zaanstad - 28-11-2026",
+    "itemId": "fe7ab231-1b18-44d5-94d0-ec5d2e6cf0d7",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/815bcb8f-76fe-49ea-9ae6-01807f2e3342",
+    "samenvatting": "Van: @iskcon.amsterdam> Verzonden: zaterdag 28 november 2026 15:49 Aan: Mailbox Raadsgriffie <raadsgriffie@zaanstad.nl> Onderwerp: ISKCON Care - kennisgeving gemeenteraad Zaanstad - 28-11-2026 Geachte leden van de gemeenteraad, geachte griffie, Namens ISKCON Care stuur ik u een gerichte kennisgeving over het getuigen- en identificatieverzoek van 28 november 2026 in het dossier . In het verzoek wordt ook de intergemeentelijke afstemming aan de orde gesteld. Bijgaand treft u een korte kennisgeving voor uw raad. Deze versie bevat geen cliëntnamen, gezondheidsgegevens of vertrouwelijke dossierproducties. Wilt u deze kennisgeving registreren, ter kennis brengen van de gemeenteraad en waar nodig doorgeleiden aan het college? Graag ontvang ik een ontvangstbevestiging, het registratienummer en informatie over de verdere behandelroute. Met vriendelijke groet, Radha Acyuta Das Voorzitter T +31 (0)6 · E @iskcon.amsterdam , Amsterdam www.ISKCONCare.org · Hello@ISKCONCare.org KvK 86710567 · AGB 98106397 U ontvangt niet vaak e-mail van@iskcon.amsterdam. Ontdek waarom dit belangrijk is Waarschuwing!: Deze e-mail is afkomstig van buiten onze organisatie. Wees extra voorzichtig met linkjes en bijlagen. Zeker als je de afzender niet herkent.",
+    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-01T09:44:05.596Z",
+    "documentInhoudOpgehaald": true,
+    "score": 13,
+    "scoreToelichting": [
+      "primeur/eerstehands bron (+3)",
       "nabijheid (+4)",
-      "recency (+8, 0.1 dag(en) oud)"
+      "recency (+6, 1.4 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "ibabs-ingekomen-stukken",
+    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
+    "categorie": "lokaal",
+    "titel": "Vrijwillige schuldhulp een warm hart met impact, ook in uw gemeente",
+    "itemId": "46562d93-9766-451d-8dad-4fbbde9d2234",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/742064bd-1845-4533-9913-a4024717c691",
+    "samenvatting": "Van: Alliantie Vrijwillige Schuldhulp | info <info@stichtingavs.nl> Verzonden: vrijdag 27 november 2026 14:44 Aan: Alliantie Vrijwillige Schuldhulp | info <info@stichtingavs.nl> Onderwerp: Vrijwillige schuldhulp: een warm hart met impact, ook in uw gemeente Aan de leden van de gemeenteraad en de wethouder van sociale zaken in uw gemeente Geachte mevrouw, heer, Gemiddeld een op de vijf huishoudens in uw gemeente worstelt helaas met geldzorgen. Achter elk dossier zit een mens die zich schaamt, slecht slaapt en het overzicht kwijt is. Vrijwillige schuldhulp kan het verschil maken tussen financieel vastlopen en een nieuw perspectief. Alliantie Vrijwillige Schuldhulp (AVS) vraagt uw bijzondere aandacht voor deze vorm van hulp. De inzet van deskundige vrijwilligers in de schuldhulp heeft grote impact voor tienduizenden hulpvragers. Onafhankelijk onderzoek van Deloitte laat in cijfers zien welke maatschappelijke waarde vrijwillige schuldhulp oplevert: € 208 miljoen per jaar. Achter de cijfers schuilt een veel bredere maatschappelijke winst, met onder andere meer financiële redzaamheid; het voorkomen van schuldhulp door preventieve aanpak en minder uitval in schuldhulptrajecten. Mensen komen uit een sociaal isolement en krijgen weer toekomstperspectief. Voor tienduizenden mensen in Nederland vormt vrijwillige schuldhulp het verschil tussen verder wegzakken in financiële problemen of opnieuw grip krijgen op het leven. Samenwerking met beroepskrachten Vrijwillige schuldhulp vervangt niet de formele gemeentelijke schuldhulpverlening, maar vult deze aan en leidt mensen toe naar hulp. Gemeenten hebben een regierol op het voorkomen en oplossen van financiële zorgen en schulden, en hebben daarvoor de kennis en de middelen. Vrijwilligersorganisaties vullen dat aan met nabijheid, tijd en persoonlijk contact. Wat betekent de samenwerking voor gemeenten? Wanneer gemeenten samenwerken met vrijwilligers helpt dat om mensen beter te bereiken en hen de juiste hulp te bieden. Deze combinatie blijkt effectief en vermindert de belasting van beroepskrachten. Daardoor kunnen gemeentelijke organisaties efficiënter werken, wat niet alleen de druk op beperkte publieke middelen verlicht, maar ook bijdraagt aan duurzame oplossingen voor de schuldenproblematiek. U ontvangt niet vaak e-mail van info@stichtingavs.nl. Ontdek waarom dit belangrijk is Waarschuwing!: Deze e-mail is afkomstig van buiten onze organisatie. Wees extra voorzichtig met linkjes en bijlagen. Zeker als je de afzender niet herkent. Het mislopen van die waarde kunnen we ons in de huidige samenleving simpelweg niet veroorloven. Vrijwillige schuldhulp is een cruciaal en onmisbaar onderdeel van de basisdienstverlening schuldhulp in uw gemeente. Daarom doen we een dringend beroep op u om vrijwillige schuldhulp te omarmen en daarin te investeren en zo de lokale vrijwillige schuldhulp te versterken. Hartelijke groet, namens het bestuur van Alliantie Vrijwillige Schuldhulp Leo Wijnbelt (voorzitter) Meer weten? Klik en l",
+    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-01T09:44:05.596Z",
+    "documentInhoudOpgehaald": true,
+    "score": 11,
+    "scoreToelichting": [
+      "voor het eerst (+2)",
+      "primeur/eerstehands bron (+3)",
+      "recency (+6, 1.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -20,47 +61,67 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Zaandijker filmmiddag",
-    "url": "https://waarheen.deorkaan.nl/agenda/zaandijker-filmmiddag-3/",
+    "titel": "Sinterklaasmuseum Westzaan",
+    "url": "https://waarheen.deorkaan.nl/agenda/sinterklaasmuseum-westzaan-4/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-01T09:45:17.796Z",
     "score": 11,
     "scoreToelichting": [
       "nabijheid (+4)",
-      "recency (+7, evenement over 1.9 dag(en))"
+      "recency (+7, evenement over 2.6 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "ibabs-ingekomen-stukken",
+    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
     "categorie": "lokaal",
-    "titel": "De toekomst van ons Zaanse erfgoed",
-    "url": "https://waarheen.deorkaan.nl/agenda/de-toekomst-van-ons-zaanse-erfgoed/",
+    "titel": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldingen",
+    "itemId": "a786d8a6-b85b-4cc0-9dfb-4fc307517659",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac60a361-4ab3-4331-ae0a-afc64106bfd2",
     "samenvatting": "",
     "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.772Z",
-    "score": 8,
+    "opgehaaldOp": "2026-12-01T09:44:05.596Z",
+    "documentInhoudOpgehaald": false,
+    "score": 10,
     "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
+      "nabijheid (+4)",
+      "recency (+6, 1.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Beth & Flo",
-    "url": "https://waarheen.deorkaan.nl/agenda/beth-flo/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-01T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.772Z",
+    "titel": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Onderhoud_busbaan_Nieuw_Vennep_loopt_door_tot_14_december",
+    "samenvatting": "De provincie herstelt het beton van de Hoogwaardig Openbaar Vervoer-busbaan (HOV2) door Nieuw-Vennep. Door de aanhoudende kou en regen van de afgelopen weken kon er geen nieuw beton worden gestort.",
+    "gepubliceerdOp": "2026-11-30T16:50:40.000Z",
+    "opgehaaldOp": "2026-12-01T09:45:04.757Z",
+    "score": 9,
+    "scoreToelichting": [
+      "voor het eerst (+2)",
+      "recency (+7, 0.7 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "categorie": "lokaal",
+    "titel": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Fietstunnel_N201_Hoofddorp_gesloten_voor_onderhoud",
+    "samenvatting": "Van maandag 7 tot en met vrijdag 11 december 2026 zijn er werkzaamheden aan de fietstunnel bij de Kruisweg (N201) in Hoofddorp. Het onderhoud wordt tussen 7.00 en 16.00 uur uitgevoerd.",
+    "gepubliceerdOp": "2026-11-30T16:12:15.000Z",
+    "opgehaaldOp": "2026-12-01T09:45:04.757Z",
     "score": 7,
     "scoreToelichting": [
-      "recency (+7, evenement over 0.9 dag(en))"
+      "recency (+7, 0.7 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -69,14 +130,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Babel Cinema: Barbara Buser",
-    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-barbara-buser/",
+    "titel": "Seniorenbingo De Vuister",
+    "url": "https://waarheen.deorkaan.nl/agenda/seniorenbingo-de-vuister-6/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-01T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-01T09:45:17.796Z",
     "score": 7,
     "scoreToelichting": [
-      "recency (+7, evenement over 0.9 dag(en))"
+      "recency (+7, evenement over 2.6 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -85,78 +146,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Nick Schilder",
-    "url": "https://waarheen.deorkaan.nl/agenda/nick-schilder/",
+    "titel": "Sinterklaasfeest in De Vuister",
+    "url": "https://waarheen.deorkaan.nl/agenda/sinterklaasfeest-in-de-vuister/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
+    "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-01T09:45:17.797Z",
     "score": 7,
     "scoreToelichting": [
-      "recency (+7, evenement over 1.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Een historische pakjesavond vol humor, muziek en romantiek",
-    "url": "https://waarheen.deorkaan.nl/agenda/een-historische-pakjesavond-vol-humor-muziek-en-romantiek/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.773Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 1.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Sinterklaas-Kerst Bingo",
-    "url": "https://waarheen.deorkaan.nl/agenda/sinterklaas-kerst-bingo/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.774Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 1.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Wintermarkt Kogerkerk",
-    "url": "https://waarheen.deorkaan.nl/agenda/wintermarkt-kogerkerk-2/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.774Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 1.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Romeo en Julia",
-    "url": "https://waarheen.deorkaan.nl/agenda/romeo-en-julia/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-03T00:00:00.000Z",
-    "opgehaaldOp": "2026-11-30T02:28:18.775Z",
-    "score": 6,
-    "scoreToelichting": [
-      "recency (+6, evenement over 2.9 dag(en))"
+      "recency (+7, evenement over 2.6 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
