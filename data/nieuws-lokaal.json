@@ -1,38 +1,24 @@
 [
   {
-    "bronId": "nh-actueel",
-    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "bronId": "ibabs-collegeberichten",
+    "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
     "categorie": "lokaal",
-    "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
-    "samenvatting": "De 44 Noord-Hollandse gemeenten bieden samen 14.142 opvangplekken voor asielzoekers aan voor de periode 2027 en 2028. Dat is 95 procent van de provinciale opgave van 14.905 plekken. Commissaris van de Koning Arthur van Dijk heeft het provinciaal verslag met deze gezamenlijke inzet gisteren aangeboden aan minister Van den Brink van Asiel en Migratie.",
-    "gepubliceerdOp": "2026-12-01T09:46:33.000Z",
-    "opgehaaldOp": "2026-12-01T09:45:04.757Z",
-    "score": 14,
+    "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat",
+    "itemId": "4c4f1a17-357e-4669-ba71-3ebbd241f17b",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
+    "samenvatting": "Kennisgeving — Hamming, J. — Ter kennisname — gemeente Zaanstad burgemeester drs. J. Hamming Stadhuisplein 100 1506 MZ Zaandam Postbus 2000 Kennisgeving 1500 GA Zaandam AAN Gemeenteraad DATUM 1 december 2026 Telefoon 14 075 www.zaanstad.nl ONDERWERP Verlenging sluiting woning Elzenstraat 3 en cameratoezicht Ter informatie van de burgemeester aan de gemeenteraad Geachte leden van de gemeenteraad, Uw raad is eerder geïnformeerd over mijn besluit om de woning aan de Elzenstraat 3 tijdelijk te sluiten en cameratoezicht in te stellen. Deze maatregelen zijn genomen om de openbare orde en veiligheid te beschermen. Aanleiding voor dit besluit was een ernstige verstoring van de openbare orde. Op 14 juli 2026 is de woning aan de Elzenstraat beschoten. Eind oktober 2026 zijn deze maatregelen verlengd. Uit informatie van de politie bleek toen dat de dreiging rond het pand nog niet was verdwenen. De huidige maatregelen lopen vandaag af. Op basis van de informatie die nu beschikbaar is, stel ik vast dat er nog steeds sprake is van een risico op nieuwe incidenten. Deze incidenten kunnen gevolgen hebben voor de openbare orde en veiligheid in de directe omgeving. Daarom heb ik besloten de sluiting van de woning en het cameratoezicht opnieuw met vier weken te verlengen, tot en met 29 december 2026. Omwonenden worden hierover geïnformeerd met een bewonersbrief. Met deze verlenging wil ik de rust in de buurt bewaren, de veiligheid van omwonenden beschermen en nieuwe verstoringen van de openbare orde voorkomen. Met vriendelijke groet, drs. J. Hamming, burgemeester",
+    "gepubliceerdOp": "2026-12-01T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-02T16:34:40.723Z",
+    "documentInhoudOpgehaald": true,
+    "score": 25,
     "scoreToelichting": [
       "actualiteit (+3)",
-      "primeur/eerstehands bron (+3)",
-      "recency (+8, evenement over 0.0 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-ingekomen-stukken",
-    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Kennisgeving gemeenteraad Zaanstad - 28-11-2026",
-    "itemId": "fe7ab231-1b18-44d5-94d0-ec5d2e6cf0d7",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/815bcb8f-76fe-49ea-9ae6-01807f2e3342",
-    "samenvatting": "Van: @iskcon.amsterdam> Verzonden: zaterdag 28 november 2026 15:49 Aan: Mailbox Raadsgriffie <raadsgriffie@zaanstad.nl> Onderwerp: ISKCON Care - kennisgeving gemeenteraad Zaanstad - 28-11-2026 Geachte leden van de gemeenteraad, geachte griffie, Namens ISKCON Care stuur ik u een gerichte kennisgeving over het getuigen- en identificatieverzoek van 28 november 2026 in het dossier . In het verzoek wordt ook de intergemeentelijke afstemming aan de orde gesteld. Bijgaand treft u een korte kennisgeving voor uw raad. Deze versie bevat geen cliëntnamen, gezondheidsgegevens of vertrouwelijke dossierproducties. Wilt u deze kennisgeving registreren, ter kennis brengen van de gemeenteraad en waar nodig doorgeleiden aan het college? Graag ontvang ik een ontvangstbevestiging, het registratienummer en informatie over de verdere behandelroute. Met vriendelijke groet, Radha Acyuta Das Voorzitter T +31 (0)6 · E @iskcon.amsterdam , Amsterdam www.ISKCONCare.org · Hello@ISKCONCare.org KvK 86710567 · AGB 98106397 U ontvangt niet vaak e-mail van@iskcon.amsterdam. Ontdek waarom dit belangrijk is Waarschuwing!: Deze e-mail is afkomstig van buiten onze organisatie. Wees extra voorzichtig met linkjes en bijlagen. Zeker als je de afzender niet herkent.",
-    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-01T09:44:05.596Z",
-    "documentInhoudOpgehaald": true,
-    "score": 13,
-    "scoreToelichting": [
+      "afwijking (+3)",
+      "belang (+4)",
+      "voor het eerst (+2)",
       "primeur/eerstehands bron (+3)",
       "nabijheid (+4)",
-      "recency (+6, 1.4 dag(en) oud)"
+      "recency (+6, 1.7 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -41,35 +27,110 @@
     "bronId": "ibabs-ingekomen-stukken",
     "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
     "categorie": "lokaal",
-    "titel": "Vrijwillige schuldhulp een warm hart met impact, ook in uw gemeente",
-    "itemId": "46562d93-9766-451d-8dad-4fbbde9d2234",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/742064bd-1845-4533-9913-a4024717c691",
-    "samenvatting": "Van: Alliantie Vrijwillige Schuldhulp | info <info@stichtingavs.nl> Verzonden: vrijdag 27 november 2026 14:44 Aan: Alliantie Vrijwillige Schuldhulp | info <info@stichtingavs.nl> Onderwerp: Vrijwillige schuldhulp: een warm hart met impact, ook in uw gemeente Aan de leden van de gemeenteraad en de wethouder van sociale zaken in uw gemeente Geachte mevrouw, heer, Gemiddeld een op de vijf huishoudens in uw gemeente worstelt helaas met geldzorgen. Achter elk dossier zit een mens die zich schaamt, slecht slaapt en het overzicht kwijt is. Vrijwillige schuldhulp kan het verschil maken tussen financieel vastlopen en een nieuw perspectief. Alliantie Vrijwillige Schuldhulp (AVS) vraagt uw bijzondere aandacht voor deze vorm van hulp. De inzet van deskundige vrijwilligers in de schuldhulp heeft grote impact voor tienduizenden hulpvragers. Onafhankelijk onderzoek van Deloitte laat in cijfers zien welke maatschappelijke waarde vrijwillige schuldhulp oplevert: € 208 miljoen per jaar. Achter de cijfers schuilt een veel bredere maatschappelijke winst, met onder andere meer financiële redzaamheid; het voorkomen van schuldhulp door preventieve aanpak en minder uitval in schuldhulptrajecten. Mensen komen uit een sociaal isolement en krijgen weer toekomstperspectief. Voor tienduizenden mensen in Nederland vormt vrijwillige schuldhulp het verschil tussen verder wegzakken in financiële problemen of opnieuw grip krijgen op het leven. Samenwerking met beroepskrachten Vrijwillige schuldhulp vervangt niet de formele gemeentelijke schuldhulpverlening, maar vult deze aan en leidt mensen toe naar hulp. Gemeenten hebben een regierol op het voorkomen en oplossen van financiële zorgen en schulden, en hebben daarvoor de kennis en de middelen. Vrijwilligersorganisaties vullen dat aan met nabijheid, tijd en persoonlijk contact. Wat betekent de samenwerking voor gemeenten? Wanneer gemeenten samenwerken met vrijwilligers helpt dat om mensen beter te bereiken en hen de juiste hulp te bieden. Deze combinatie blijkt effectief en vermindert de belasting van beroepskrachten. Daardoor kunnen gemeentelijke organisaties efficiënter werken, wat niet alleen de druk op beperkte publieke middelen verlicht, maar ook bijdraagt aan duurzame oplossingen voor de schuldenproblematiek. U ontvangt niet vaak e-mail van info@stichtingavs.nl. Ontdek waarom dit belangrijk is Waarschuwing!: Deze e-mail is afkomstig van buiten onze organisatie. Wees extra voorzichtig met linkjes en bijlagen. Zeker als je de afzender niet herkent. Het mislopen van die waarde kunnen we ons in de huidige samenleving simpelweg niet veroorloven. Vrijwillige schuldhulp is een cruciaal en onmisbaar onderdeel van de basisdienstverlening schuldhulp in uw gemeente. Daarom doen we een dringend beroep op u om vrijwillige schuldhulp te omarmen en daarin te investeren en zo de lokale vrijwillige schuldhulp te versterken. Hartelijke groet, namens het bestuur van Alliantie Vrijwillige Schuldhulp Leo Wijnbelt (voorzitter) Meer weten? Klik en l",
-    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-01T09:44:05.596Z",
+    "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
+    "itemId": "39b951f6-33a1-4a6c-bb1b-7866089d92a7",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+    "samenvatting": "POSTBUS 3007 | 2001 DA HAARLEM Colleges van Burgemeester en Wethouders in Zaanstreek-Waterland Betreft: Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet Commissaris van de Koning Uw contactpersoon secretariaatPRT@noord-holland.nl 1 | 2 Verzenddatum 30 november 2026 Kenmerk Postbus 3007 2001 DA Haarlem Telefoon (023) 514 3143 Houtplein 33 2012 DE Haarlem www.noord-holland.nl Kvk-nummer 34362354 Btw-nummer NL.0010.03.124.B.08 Geacht college, Op 27 maart jl. informeerde ik u per brief over de start van de tweede cyclus van de spreidingswet. Begin dit jaar stelde het Rijk voor Noord- Holland een asielopvangopgave van 14.905 opvangplaatsen voor de komende twee jaren vast, en verdeelde die indicatief over de gemeenten. In de afgelopen maanden heeft u de mogelijkheden onderzocht voor eigen realisatie van opvangplaatsen, en heeft u onderling afgestemd over (her)verdeling van opvangplaatsen binnen uw regio. Het resultaat hiervan heb ik vandaag conform artikel 4 tweede lid, van de wet in bijgaand verslag aan de Minister van Asiel en Migratie aangeboden. Dit verslag vormt de basis voor nieuwe gemeentelijke opvangtaakstellingen voor de komende twee jaren. In deze brief informeer ik u hierover. Herverdeelde opvangopgave In het provinciaal verslag wordt duidelijk dat gemeenten in Noord- Holland de komende jaren gezamenlijk 14.142 opvangplaatsen beschikbaar stellen, en ten opzichte van de indicatieve verdeling ruim 2.000 opvangplaatsen onderling hebben herverdeeld. Een door de Minister te verdelen aantal van 763 opvangplaatsen blijft over. Dat is een ander beeld dan in 2024, toen beduidend minder opvangplaatsen werden herverdeeld, en de restopgave ruim tweemaal zo hoog was. In de regio Zaanstreek-Waterland hebben gemeenten de diverse opvangopgaven onderling verdeeld, waarbij de regionale opvangopgave volledig wordt ingevuld door de gemeenten Zaanstad (1.550 plaatsen) en Waterland (251 plaatsen). Het regionale tekort aan amv- 2 | 2 opvangplaatsen wordt ruim gecompenseerd door het aangeboden aantal reguliere opvangplaatsen. Met gemeenteraadsverkiezingen en de vorming van nieuwe colleges speelde het proces van invulling en verdeling van de opvangopgave zich af in een bestuurlijk complexe periode. Dat gemeenten in de regio Zaanstreek-Waterland desondanks in deze mate bereid zijn gebleken verantwoordelijkheid te nemen, verdient waardering. Nieuwe taakstellingen en realisatie Conform de wet neemt de Minister uiterlijk op 31 december 2026 het verdeelbesluit voor Noord-Holland, waarin de gemeentelijke opvangtaakstellingen staan die gelden voor de komende twee jaren. De verdeling in bijgaand provinciaal verslag vormt daarbij de basis, waarbij de Minister de restopgave van 763 opvangplaatsen op basis van de beleidsregel verdeelt over gemeenten die hun opgave in het verslag (door eigen aanbod of via uitruil) niet volledig hebben ingevuld. Ook na publicatie van het verdeelbesluit is het mogelijk taakstellingen onderling uit te ruilen; het verdeel",
+    "gepubliceerdOp": "2026-12-01T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-02T16:34:48.989Z",
     "documentInhoudOpgehaald": true,
-    "score": 11,
+    "score": 22,
+    "scoreToelichting": [
+      "actualiteit (+3)",
+      "belang (+4)",
+      "voor het eerst (+2)",
+      "primeur/eerstehands bron (+3)",
+      "nabijheid (+4)",
+      "recency (+6, 1.7 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "ibabs-ingekomen-stukken",
+    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
+    "categorie": "lokaal",
+    "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland",
+    "itemId": "5b9c755a-1c66-481e-a8a4-1412cf6edf20",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6bfaf369-b501-4255-9d04-d33b9859753f",
+    "samenvatting": "Revisie fietsroutenetwerk Financiële najaarstukken Voortgang ontwikkelprogramma Bestuursmededeling Voor raden en Staten na AB 25 nov 2026 Jaarlijks legt het bestuur verantwoording af over het in het afgelopen jaar gevoerde beleid en financieel beheer. Het algemeen bestuur van Recreatieschap Twiske-Waterland stelde de najaarsnotitie 2026 en de kadernota 2028 definitief vast op 25 november 2026. De kadernota 2028 wordt ter kennisname aangeboden aan de raden en Staten van de participanten. Het project wordt opgenomen in het Ontwikkelprogramma van Twiske-Waterland. Het algemeen bestuur heeft op 25 november 2026 ingestemd met de vernieuwing. Het recreatieschap werkt de aanpak verder uit, met betrokkenheid van gemeenten en gebiedspartners. De gemeenteraden en Provinciale Staten worden op de hoogte gehouden van de voortgang. Jaarlijks wordt de voortgang van het voortschrijdend ontwikkelprogramma aan het bestuur gerapporteerd. Het bestuur kan daarbij sturen en prioriteren waar nodig. In 2026 is voortgang geboekt bij diverse projecten in Waterland en Het Twiske, waaronder de ontwikkeling van de Twiske Poort, de upgrade van de toiletgebouwen in Het Twiske en het project Landvasten. Bekijk de vergaderstukken Volg het recreatieschap via LinkedIn De negen openbare toiletvoorzieningen in Het Twiske worden gerenoveerd en gemoderniseerd. De voorbereidingen zijn in volle gang: de plannen worden technisch uitgewerkt en het onderzoek naar de toegankelijkheid van de gebouwen is afgerond. Ook wordt de bebording vernieuwd. Deze moet aansluiten bij de identiteit van Het Twiske, met bijzondere aandacht voor inclusiviteit en toegankelijkheid. Vernieuwing toiletgebouwen en bebording Recreatieschap Twiske-Waterland gaat het fietsknooppuntennetwerk in zijn werkgebied vernieuwen. Het huidige netwerk voldoet niet meer aan de wensen van gebruikers. De vernieuwing is gericht op aantrekkelijke, veilige en samenhangende fietsroutes voor inwoners en bezoekers. Ook draagt de aanpak bij aan een betere spreiding van recreanten, met aandacht voor kwetsbare natuur. De uitvoering is voorzien in 2027 en 2028. Het recreatieschap sluit daarbij aan op de regionale vernieuwing van het fietsroutenetwerk en stemt de aanpak af met andere werkzaamheden, waaronder de herinrichting van routes langs de Markermeerdijken.",
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-02T16:34:48.989Z",
+    "documentInhoudOpgehaald": true,
+    "score": 16,
     "scoreToelichting": [
       "voor het eerst (+2)",
       "primeur/eerstehands bron (+3)",
-      "recency (+6, 1.4 dag(en) oud)"
+      "nabijheid (+4)",
+      "recency (+7, 0.7 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Sinterklaasmuseum Westzaan",
-    "url": "https://waarheen.deorkaan.nl/agenda/sinterklaasmuseum-westzaan-4/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-01T09:45:17.796Z",
-    "score": 11,
+    "titel": "Provincie Noord-Holland werkt mogelijkheden voor warmtefonds en expertteam verder uit",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_Noord_Holland_werkt_mogelijkheden_voor_warmtefonds_en_expertteam_verder_uit",
+    "samenvatting": "De provincie Noord-Holland onderzoekt de mogelijkheden voor een provinciaal fonds en een expertteam voor warmtenetten. De afgelopen maanden bekeek de provincie hoe zij gemeenten kan helpen bij de ontwikkeling van warmtenetten. Daaruit komt naar voren dat een fonds en een expertteam kansrijke opties zijn. De provincie brengt de nodige maatregelen en risico’s in kaart.",
+    "gepubliceerdOp": "2026-12-02T09:47:44.000Z",
+    "opgehaaldOp": "2026-12-02T16:35:40.308Z",
+    "score": 15,
     "scoreToelichting": [
-      "nabijheid (+4)",
-      "recency (+7, evenement over 2.6 dag(en))"
+      "belang (+4)",
+      "primeur/eerstehands bron (+3)",
+      "recency (+8, 0.3 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "categorie": "lokaal",
+    "titel": "Provincie verleent ontheffing voor datacenter in Aalsmeer",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_verleent_ontheffing_voor_datacenter_in_Aalsmeer",
+    "samenvatting": "De provincie Noord-Holland heeft een ontheffing verleend voor een datacenter aan de Oosteinderweg 247B in Aalsmeer. De gemeente kan nu de aanvraag voor een omgevingsvergunning verder behandelen. De ontheffing is nog geen toestemming om te bouwen.",
+    "gepubliceerdOp": "2026-12-02T13:18:01.000Z",
+    "opgehaaldOp": "2026-12-02T16:35:40.308Z",
+    "score": 15,
+    "scoreToelichting": [
+      "belang (+4)",
+      "primeur/eerstehands bron (+3)",
+      "recency (+8, 0.1 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "categorie": "lokaal",
+    "titel": "Noord-Holland zet extra stappen voor schoon en gezond water",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Holland_zet_extra_stappen_voor_schoon_en_gezond_water",
+    "samenvatting": "De provincie Noord-Holland heeft de ontwerp-evaluatie van de Kaderrichtlijn Water vastgesteld en werkt aan een gerichte aanpak voor de periode 2028–2033.",
+    "gepubliceerdOp": "2026-12-02T11:17:00.000Z",
+    "opgehaaldOp": "2026-12-02T16:35:40.308Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.2 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "categorie": "lokaal",
+    "titel": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
+    "samenvatting": "Gedeputeerde Staten willen een ontheffing geven voor een grootschalig batterijopslagsysteem aan de Noorderweg 132 in Wijdewormer. Het systeem helpt het elektriciteitsnet in Noord-Holland stabiel en betrouwbaar te houden.",
+    "gepubliceerdOp": "2026-12-02T09:53:18.000Z",
+    "opgehaaldOp": "2026-12-02T16:35:40.308Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.3 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -78,33 +139,15 @@
     "bronId": "ibabs-ingekomen-stukken",
     "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
     "categorie": "lokaal",
-    "titel": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldingen",
-    "itemId": "a786d8a6-b85b-4cc0-9dfb-4fc307517659",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac60a361-4ab3-4331-ae0a-afc64106bfd2",
+    "titel": "Fijne dagen!",
+    "itemId": "e90527ec-24d0-4fac-a7eb-6cb34a1c0361",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e90527ec-24d0-4fac-a7eb-6cb34a1c0361",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-11-30T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-01T09:44:05.596Z",
+    "gepubliceerdOp": "2026-12-02T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-02T16:34:48.989Z",
     "documentInhoudOpgehaald": false,
-    "score": 10,
+    "score": 7,
     "scoreToelichting": [
-      "nabijheid (+4)",
-      "recency (+6, 1.4 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "nh-actueel",
-    "bronNaam": "Provincie Noord-Holland — Actueel",
-    "categorie": "lokaal",
-    "titel": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Onderhoud_busbaan_Nieuw_Vennep_loopt_door_tot_14_december",
-    "samenvatting": "De provincie herstelt het beton van de Hoogwaardig Openbaar Vervoer-busbaan (HOV2) door Nieuw-Vennep. Door de aanhoudende kou en regen van de afgelopen weken kon er geen nieuw beton worden gestort.",
-    "gepubliceerdOp": "2026-11-30T16:50:40.000Z",
-    "opgehaaldOp": "2026-12-01T09:45:04.757Z",
-    "score": 9,
-    "scoreToelichting": [
-      "voor het eerst (+2)",
       "recency (+7, 0.7 dag(en) oud)"
     ],
     "aiBeoordeling": null,
@@ -114,14 +157,14 @@
     "bronId": "nh-actueel",
     "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Fietstunnel_N201_Hoofddorp_gesloten_voor_onderhoud",
-    "samenvatting": "Van maandag 7 tot en met vrijdag 11 december 2026 zijn er werkzaamheden aan de fietstunnel bij de Kruisweg (N201) in Hoofddorp. Het onderhoud wordt tussen 7.00 en 16.00 uur uitgevoerd.",
-    "gepubliceerdOp": "2026-11-30T16:12:15.000Z",
-    "opgehaaldOp": "2026-12-01T09:45:04.757Z",
+    "titel": "Vervolgonderzoek naar verbindingen over het Noordhollandsch Kanaal",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vervolgonderzoek_naar_verbindingen_over_het_Noordhollandsch_Kanaal",
+    "samenvatting": "De provincie Noord-Holland gaat een vervolgonderzoek doen naar mogelijkheden om de verbindingen over het Noordhollandsch Kanaal betrouwbaarder en veiliger te maken. De uitval van vlotbruggen heeft grote gevolgen voor inwoners, ondernemers en de bereikbaarheid in de omgeving.",
+    "gepubliceerdOp": "2026-12-01T11:13:40.000Z",
+    "opgehaaldOp": "2026-12-02T16:35:40.308Z",
     "score": 7,
     "scoreToelichting": [
-      "recency (+7, 0.7 dag(en) oud)"
+      "recency (+7, 1.2 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -130,14 +173,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Seniorenbingo De Vuister",
-    "url": "https://waarheen.deorkaan.nl/agenda/seniorenbingo-de-vuister-6/",
+    "titel": "Tis hier Geen Hotel 3",
+    "url": "https://waarheen.deorkaan.nl/agenda/tis-hier-geen-hotel-3/",
     "samenvatting": "",
     "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-01T09:45:17.796Z",
+    "opgehaaldOp": "2026-12-02T16:35:53.657Z",
     "score": 7,
     "scoreToelichting": [
-      "recency (+7, evenement over 2.6 dag(en))"
+      "recency (+7, evenement over 1.3 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -146,14 +189,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Sinterklaasfeest in De Vuister",
-    "url": "https://waarheen.deorkaan.nl/agenda/sinterklaasfeest-in-de-vuister/",
+    "titel": "Tim Kroezen",
+    "url": "https://waarheen.deorkaan.nl/agenda/tim-kroezen/",
     "samenvatting": "",
     "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-01T09:45:17.797Z",
+    "opgehaaldOp": "2026-12-02T16:35:53.658Z",
     "score": 7,
     "scoreToelichting": [
-      "recency (+7, evenement over 2.6 dag(en))"
+      "recency (+7, evenement over 1.3 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
