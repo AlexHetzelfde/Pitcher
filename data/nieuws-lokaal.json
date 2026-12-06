@@ -3,83 +3,11 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Kerstmarkt Krommenie",
-    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-06-kerstmarkt-krommenie/",
+    "titel": "SINT in WORMER",
+    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-06-sint-in-wormer/",
     "samenvatting": "",
     "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.010Z",
-    "score": 11,
-    "scoreToelichting": [
-      "nabijheid (+4)",
-      "recency (+7, evenement over 0.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Kerststallententoonstelling in Krommenie",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerststallententoonstelling-in-krommenie/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.011Z",
-    "score": 11,
-    "scoreToelichting": [
-      "nabijheid (+4)",
-      "recency (+7, evenement over 0.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-collegeberichten",
-    "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Medewerkersbetrokkenheidsonderzoek  en Evaluatie Organisatieontwikkeling",
-    "itemId": "0c4e6d52-df2a-4ada-8ef2-b20f452b3382",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/0c4e6d52-df2a-4ada-8ef2-b20f452b3382",
-    "samenvatting": "Raadsinformatiebrief — Doeves - de Boer, M.  — Actieve informatievoorziening",
-    "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:46:29.151Z",
-    "documentInhoudOpgehaald": false,
-    "score": 10,
-    "scoreToelichting": [
-      "primeur/eerstehands bron (+3)",
-      "recency (+7, 1.1 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-collegeberichten",
-    "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Kennisgeving van Burgemeester Hamming: Verlenging sluiting woning Zuiddijk 172 en cameratoezicht",
-    "itemId": "3bf93418-8e54-408c-b7f6-4ee88e77b1ca",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3bf93418-8e54-408c-b7f6-4ee88e77b1ca",
-    "samenvatting": "Kennisgeving — Hamming, J. — Actieve informatievoorziening",
-    "gepubliceerdOp": "2026-12-03T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:46:29.151Z",
-    "documentInhoudOpgehaald": false,
-    "score": 10,
-    "scoreToelichting": [
-      "belang (+4)",
-      "recency (+6, 2.1 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "2de Kans Kunst",
-    "url": "https://waarheen.deorkaan.nl/agenda/2de-kans-kunst-11/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-05T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.010Z",
+    "opgehaaldOp": "2026-12-06T02:06:57.649Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.1 dag(en) oud)"
@@ -91,11 +19,11 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Kerststallen tentoonstelling",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerststallenexpositie-5/",
+    "titel": "ZaanFolk Sessie",
+    "url": "https://waarheen.deorkaan.nl/agenda/zaanfolk-sessie-16/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-05T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.010Z",
+    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-06T02:06:57.649Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.1 dag(en) oud)"
@@ -104,80 +32,14 @@
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "ibabs-collegeberichten",
-    "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Overzicht moties en toezeggingen wethouder van der Laan afgedaan",
-    "itemId": "282ef705-7354-406b-bbce-d548aa18e99e",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/282ef705-7354-406b-bbce-d548aa18e99e",
-    "samenvatting": "Aanbiedingsbrief — Laan, van der H. — Ter kennisname",
-    "gepubliceerdOp": "2026-12-04T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:46:29.151Z",
-    "documentInhoudOpgehaald": false,
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 1.1 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Jazz Inverdan: HOT Trio",
-    "url": "https://waarheen.deorkaan.nl/agenda/jazz-inverdan-hot-trio/",
+    "titel": "Informatieavond energie en salderingsregeling",
+    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-07-informatieavond-energie-en-salderingsregeling/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.010Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 0.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Excursie vaartocht ‘Trekvogels en Overwinteraars’",
-    "url": "https://waarheen.deorkaan.nl/agenda/excursie-vaartocht-trekvogels-en-overwinteraars-6/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.010Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 0.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "De Fabriek: Amélie - 25th Anniversary -",
-    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-amelie-25th-anniversary/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.011Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 0.9 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "De Fabriek: Royal Opera House 26/27 Carmen",
-    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-royal-opera-house-26-27-carmen/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-05T02:49:02.011Z",
+    "gepubliceerdOp": "2026-12-07T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-06T02:06:57.650Z",
     "score": 7,
     "scoreToelichting": [
       "recency (+7, evenement over 0.9 dag(en))"
