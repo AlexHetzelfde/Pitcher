@@ -3,14 +3,15 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "SINT in WORMER",
-    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-06-sint-in-wormer/",
+    "titel": "Levende Advent in Zaandam",
+    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-10-levende-advent-in-zaandam/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-06T02:06:57.649Z",
-    "score": 8,
+    "gepubliceerdOp": "2026-12-10T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.459Z",
+    "score": 10,
     "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
+      "nabijheid (+4)",
+      "recency (+6, evenement over 2.9 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -19,30 +20,142 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "ZaanFolk Sessie",
-    "url": "https://waarheen.deorkaan.nl/agenda/zaanfolk-sessie-16/",
+    "titel": "Zaanlinq Kerstbijeenkomst",
+    "url": "https://waarheen.deorkaan.nl/agenda/zaanlinq-kerstbijeenkomst/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-06T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-06T02:06:57.649Z",
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, 0.1 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Informatieavond energie en salderingsregeling",
-    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-07-informatieavond-energie-en-salderingsregeling/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-07T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-06T02:06:57.650Z",
+    "gepubliceerdOp": "2026-12-08T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.458Z",
     "score": 7,
     "scoreToelichting": [
       "recency (+7, evenement over 0.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "The Best of Sven en Matthijs",
+    "url": "https://waarheen.deorkaan.nl/agenda/the-best-of-sven-en-matthijs/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-08T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.458Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 0.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "De Fabriek: Whispers in May",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-whispers-in-may/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-08T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.458Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 0.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Jaap Schipperlezing in de Bullekerk",
+    "url": "https://waarheen.deorkaan.nl/agenda/jaap-schipperlezing-in-de-bullekerk/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-08T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.458Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 0.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "KunstFilmFabriek: Kusama in Holland",
+    "url": "https://waarheen.deorkaan.nl/agenda/kunstfilmfabriek-kusama-in-holland/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-09T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.458Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Kerstmarkt Torenerf",
+    "url": "https://waarheen.deorkaan.nl/agenda/kerstmarkt-torenerf/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-09T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.459Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Boekpresentatie Bert Koene",
+    "url": "https://waarheen.deorkaan.nl/agenda/boekpresentatie-bert-koene/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-09T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.459Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Muzikaal afscheid van Joshua Prins",
+    "url": "https://waarheen.deorkaan.nl/agenda/muzikaal-afscheid-van-joshua-prins/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-09T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.459Z",
+    "score": 7,
+    "scoreToelichting": [
+      "recency (+7, evenement over 1.9 dag(en))"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "The Ruggeds",
+    "url": "https://waarheen.deorkaan.nl/agenda/the-ruggeds/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-10T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-07T02:16:49.459Z",
+    "score": 6,
+    "scoreToelichting": [
+      "recency (+6, evenement over 2.9 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
