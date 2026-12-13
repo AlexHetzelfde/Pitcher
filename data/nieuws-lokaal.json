@@ -1,17 +1,16 @@
 [
   {
-    "bronId": "nh-actueel",
-    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Commissaris van de Koning bezoekt Bloemendaal",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal",
-    "samenvatting": "Commissaris van de Koning Arthur van Dijk bracht op maandag 7 december een ambtsbezoek aan de gemeente Bloemendaal. Burgemeester Michel Rog ontving hem hartelijk bij het iconische witte gemeentehuis.",
-    "gepubliceerdOp": "2026-12-11T16:20:06.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:33.247Z",
-    "score": 10,
+    "titel": "BOERenMARKT",
+    "url": "https://waarheen.deorkaan.nl/agenda/boerenmarkt-7/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-13T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-13T09:00:11.856Z",
+    "score": 8,
     "scoreToelichting": [
-      "primeur/eerstehands bron (+3)",
-      "recency (+7, 0.8 dag(en) oud)"
+      "recency (+8, 0.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -20,14 +19,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Roots aan de Zaan: Eric Devries & The Song & Dance Band",
-    "url": "https://waarheen.deorkaan.nl/agenda/roots-aan-de-zaan-eric-devries-the-song-dance-band/",
+    "titel": "Voorlezen, poppendokter Leny en koffie & taart",
+    "url": "https://waarheen.deorkaan.nl/agenda/voorlezen-poppendokter-leny-en-koffie-taart-9/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.110Z",
-    "score": 7,
+    "gepubliceerdOp": "2026-12-13T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-13T09:00:11.856Z",
+    "score": 8,
     "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
+      "recency (+8, 0.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -36,14 +35,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Concerten bij Kaarslicht: Nuron Mukumi",
-    "url": "https://waarheen.deorkaan.nl/agenda/concerten-bij-kaarslicht-nuron-mukumi/",
+    "titel": "Kerstconcert met Dickenskoor",
+    "url": "https://waarheen.deorkaan.nl/agenda/kerstconcert-met-dickenskoor/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.110Z",
-    "score": 7,
+    "gepubliceerdOp": "2026-12-13T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-13T09:00:11.856Z",
+    "score": 8,
     "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
+      "recency (+8, 0.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -52,14 +51,30 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "ANTS × HEMKADE",
-    "url": "https://waarheen.deorkaan.nl/agenda/ants-x-hemkade/",
+    "titel": "Luchtige lezingen in De Vuister",
+    "url": "https://waarheen.deorkaan.nl/agenda/luchtige-lezingen-in-de-vuister-6/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.110Z",
-    "score": 7,
+    "gepubliceerdOp": "2026-12-13T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-13T09:00:11.856Z",
+    "score": 8,
     "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
+      "recency (+8, 0.4 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Kerstfeest in de Jisper Kerk",
+    "url": "https://waarheen.deorkaan.nl/agenda/kerstfeest-in-de-jisper-kerk/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-13T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-13T09:00:11.856Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -69,125 +84,13 @@
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
     "titel": "ZRC Pauwin Got Talent",
-    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-12-zrc-pauwin-got-talent/",
+    "url": "https://waarheen.deorkaan.nl/agenda/zrc-pauwin-got-talent/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.111Z",
-    "score": 7,
+    "gepubliceerdOp": "2026-12-13T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-13T09:00:11.857Z",
+    "score": 8,
     "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Carols from Scratch",
-    "url": "https://waarheen.deorkaan.nl/agenda/carols-from-scratch/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.111Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Volkskerstzang in de Sint-Bonifatiuskerk",
-    "url": "https://waarheen.deorkaan.nl/agenda/volkskerstzang/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.111Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Mefisto",
-    "url": "https://waarheen.deorkaan.nl/agenda/mefisto/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.111Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Aqueerius & Theater Walhalla",
-    "url": "https://waarheen.deorkaan.nl/agenda/aqueerius-theater-walhalla/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.111Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Queer Art Expositie Paradijsvogels",
-    "url": "https://waarheen.deorkaan.nl/agenda/queer-art-expositie-paradijsvogels/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.111Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Indieplayground Wave Invasion!",
-    "url": "https://waarheen.deorkaan.nl/agenda/indieplayground-wave-invasion/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-12T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:47.112Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "hhnk-nieuws",
-    "bronNaam": "Hoogheemraadschap Hollands Noorderkwartier — Nieuws",
-    "categorie": "lokaal",
-    "titel": "HHNK onderzoekt inbraak in digitale systemen",
-    "url": "https://www.hhnk.nl/hhnk-onderzoekt-inbraak-in-digitale-systemen",
-    "samenvatting": "Door een digitale inbraak bij HHNK is mijnHHNK tijdelijk niet beschikbaar.",
-    "gepubliceerdOp": "2026-12-11T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-12T10:53:32.603Z",
-    "score": 6,
-    "scoreToelichting": [
-      "recency (+6, 1.5 dag(en) oud)"
+      "recency (+8, 0.4 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
