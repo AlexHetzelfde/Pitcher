@@ -1,106 +1,57 @@
 [
   {
+    "bronId": "ibabs-collegeberichten",
+    "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
+    "categorie": "lokaal",
+    "titel": "Kennisgeving wethouder De Boer: Antwoordbrief Gedeputeerde Staten op reactiebrief college n.a.v. voorgenomen besluit voorkeursvariant Variantenstudie N203 Krommenie",
+    "itemId": "49732516-97d1-4553-aa8f-6e379123d801",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ebf7b7a6-3d59-422d-bbb3-736774a9c6d2",
+    "samenvatting": "Kennisgeving — Doeves - de Boer, M.  — Actieve informatievoorziening — gemeente Zaanstad wethouder M. de Boer Stadhuisplein 100 1506 MZ Zaandam Postbus 2000 Kennisgeving 1500 GA Zaandam AAN Gemeenteraad DATUM 14 december 2026 Telefoon 14 075 www.zaanstad.nl ONDERWERP Antwoordbrief Gedeputeerde Staten op reactiebrief college n.a.v. voorgenomen besluit voorkeursvariant Variantenstudie N203 Krommenie Geachte leden van de gemeenteraad van Zaanstad, Bijgaand ontvangt u ter kennisname de door het college ontvangen brief van Gedeputeerde Staten (GS) d.d. 3 december 2026 over de ‘Voorkeursvariant N203 Krommenie’. De brief van GS is een antwoord op de door het college verzonden brief ‘Voorgenomen besluit voorkeursvariant Variantenstudie N203 Krommenie’ d.d. 6 oktober 2026, waarin het college zijn reactie heeft gegeven op dit voorgenomen besluit van GS. Eerder, op 1 oktober 2026 heeft u tijdens het Zaanstad Beraad uw wensen en bedenkingen geuit op een concept reactiebrief van het college. Naar aanleiding daarvan is de definitieve brief met een viertal punten aangevuld (zie de Aanbiedingsbrief aan de raad d.d. 6 oktober 2026). In de antwoordbrief geeft GS aan een aantal door Zaanstad ingebrachte onderdelen wel over te nemen c.q. mee te nemen in de verdere uitwerking van de Variantenstudie en een aantal onderdelen niet of in beperkte mate. Zaanstad gaat hierover de komende tijd verder in gesprek met de provincie, niet alleen ambtelijk maar ook bestuurlijk in (de aanloop naar) de volgende Stuurgroep in februari 2027. Daarnaast ziet Zaanstad graag dat de provincie de lobby richting het Rijk krachtiger en gerichter oppakt om te komen tot een bredere verkenning van Rijk en regio naar de multimodale bereikbaarheid van Noord-Holland boven het Noordzeekanaal, inclusief een oost-westverbinding tussen de A8 en A9. Ook daarover gaat Zaanstad verder in gesprek met de provincie. Naast het ‘Multimodaal Toekomstbeeld’ van de Metropoolregio Amsterdam is namelijk bijvoorbeeld ook het ‘Toekomstperspectief Hoofdwegennet’ dat getrokken wordt door het rijk zelf in samenwerking met de regio, een belangrijke tafel om e.e.a. in te brengen. Het college zal u te zijner tijd informeren over de verdere besluitvorming door de provincie. Een definitief besluit over de voorkeursvariant door Provinciale Staten wordt naar verwachting op 1 februari 2027 genomen. Met vriendelijke groet, M. de Boer, wethouder",
+    "gepubliceerdOp": "2026-12-14T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-15T15:16:29.192Z",
+    "documentInhoudOpgehaald": true,
+    "score": 17,
+    "scoreToelichting": [
+      "belang (+4)",
+      "primeur/eerstehands bron (+3)",
+      "nabijheid (+4)",
+      "recency (+6, 1.6 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
     "bronId": "nh-actueel",
     "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
-    "samenvatting": "De provincie Noord-Holland heeft dit jaar bijna € 4,7 miljoen subsidie verleend voor de restauratie van 38 rijksmonumenten.",
-    "gepubliceerdOp": "2026-12-14T09:58:20.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:14.913Z",
-    "score": 12,
+    "titel": "Gé Frankentunnel in Zaandam geopend: betere doorstroom op de Thorbeckeweg (N516)",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ge_Frankentunnel_in_Zaandam_geopend_betere_doorstroom_op_de_Thorbeckeweg_N516",
+    "samenvatting": "Na een aantal jaar voorbereiden en bouwen is deze week de Gé Frankentunnel in Zaandam feestelijk geopend. De nieuwe tunnel onder het kruispunt van de Thorbeckeweg (N516) en de Wibautstraat zorgt voor een veiliger kruispunt en een betere doorstroming van het verkeer in en rond Zaandam.",
+    "gepubliceerdOp": "2026-12-15T15:18:43.000Z",
+    "opgehaaldOp": "2026-12-15T15:17:33.818Z",
+    "score": 17,
     "scoreToelichting": [
-      "belang (+4)",
+      "actualiteit (+3)",
+      "voor het eerst (+2)",
+      "nabijheid (+4)",
       "recency (+8, evenement over 0.0 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Alzheimer Café Zaanstad",
-    "url": "https://waarheen.deorkaan.nl/agenda/alzheimer-cafe-zaanstad-9/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-16T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.438Z",
-    "score": 11,
-    "scoreToelichting": [
-      "nabijheid (+4)",
-      "recency (+7, evenement over 1.6 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-ingekomen-stukken",
-    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-    "categorie": "lokaal",
-    "titel": "nieuwsbrief / december 2026 / nummer 04",
-    "itemId": "1eb7ce7c-261d-487c-8a88-7654912c4fdb",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-14T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:21:45.820Z",
-    "documentInhoudOpgehaald": false,
+    "titel": "Alles over datacenters in Noord-Holland Magazine",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Alles_over_datacenters_in_Noord_Holland_Magazine",
+    "samenvatting": "Noord-Holland Magazine zet een aantal belangrijke feiten over datacenters op een rij. In de nieuwe editie worden ook 4 vrijwilligers met een groot Noord-Hollands hart in het zonnetje gezet en is er aandacht voor podiumkunstenaars en bibliotheken. Wie meedoet aan de provincienieuwsquiz over 2026 maakt kans op 2 mooie prijzen.",
+    "gepubliceerdOp": "2026-12-15T10:52:56.000Z",
+    "opgehaaldOp": "2026-12-15T15:17:33.818Z",
     "score": 10,
     "scoreToelichting": [
       "voor het eerst (+2)",
-      "recency (+8, 0.4 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "OEN! Orkaans Eindejaars Nieuwsquiz",
-    "url": "https://waarheen.deorkaan.nl/agenda/oen-orkaans-eindejaars-nieuwsquiz/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-15T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.436Z",
-    "score": 10,
-    "scoreToelichting": [
-      "voor het eerst (+2)",
-      "recency (+8, evenement over 0.6 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-ingekomen-stukken",
-    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Politiek Dier",
-    "itemId": "dede8a49-4830-4323-99f8-cb22218256b7",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/dede8a49-4830-4323-99f8-cb22218256b7",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-14T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:21:45.820Z",
-    "documentInhoudOpgehaald": false,
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, 0.4 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-ingekomen-stukken",
-    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-    "categorie": "lokaal",
-    "titel": "nachtvluchten en coalitie-akkoord",
-    "itemId": "b056eee0-bbf1-4189-8af5-57d87b973efb",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac52bc62-cf20-4e62-93c3-7c2157b9aca0",
-    "samenvatting": "Factsheet Nachtvluchten Definitie ● Nachtvluchten zijn volgens Schiphol en LVNL “alle vluchten die tussen 23.00 uur ’s avonds en 07.00 uur ’s ochtends plaatsvinden.” Nachtvluchten op Schiphol ● In 2025 zijn de volgende gemiddelde aantallen vluchten per uurblok (kleurschaal) en gedurende de hele nacht (curves) uitgevoerd. ● Er is een duidelijke piek in het vakantieseizoen. ● Transavia en KLM voeren op afstand de meeste nachtvluchten uit op Schiphol: ● Transavia vervoert (bijna) alleen passagiers en hun bagage; KLM ook veel vracht. Belangrijke bestemmingen: Spanje, Portugal, Griekenland. ● Luchtvracht bestaat voor een belangrijk deel uit bloemen, vis, groente/fruit, apparaten, machi- nes, motoren, onderdelen en pakketpost. ●Door ook in de nacht te vliegen worden toestel- len optimaal benut, t.b.v. lagere ticketprijzen. Hinder en slaapverstoring ● In 2022 ervoeren 220.000 Nederlanders (16+) ernstige slaapverstoring door luchtvaart. ● Vooral rondom Schiphol komt ernstige slaap- verstoring veel voor, bij tot wel 19-29% van de volwassenen in delen van de Haarlemmermeer en Uitgeest. ● Vluchten in de vroege ochtend, avond en nacht veroorzaken relatief meer hinderklachten. ● Vliegtuiggeluid leidt bij gelijke gemiddelde blootstelling in de nacht (L night ) tot een veel grotere mate van slaapverstoring (d.w.z. moeite met inslapen dan wel wakker worden) dan andere geluidsbronnen (zie figuur). ● Daarmee is aannemelijk dat ook buiten de 40 dB L night -contour veel mensen ernstige slaap- verstoring door vliegtuiggeluid ervaren. 20 jaar oude beleidsinformatie van de Rijksoverheid en een recente studie bij MAA bevestigen dit. ● Vooral tijdens lichte en REM-slaap, veel voorko- mend in de 2 e helft van de nacht, is de kans op ontwaken door vliegtuiggeluid groter. Gezondheidseffecten ● De Belgische Hoge gezondheidsraad stelt: ①\"Slaapverstoring is het belangrijkste nadelige gevolg voor de gezondheid van nachtelijk vliegtuiglawaai. \" ② \"Slaap vervult een essentiële fysiologische functie die niet kan worden vervangen (geheu- genconsolidatie, belangrijke immunologische en endocriene processen). Het herstellend ver- mogen ervan wordt bepaald door de slaap- duur en de slaapkwaliteit, die beide worden beïnvloed door de intensiteit van het lawaai, het aantal vluchten en de spreiding in de tijd.\" ③ Kortetermijngevolgen van korte slaapduur en een slechte slaapkwaliteit: slechte prestaties overdag en prikkelbaarheid. ④ Langetermijntermijngevolgen van korte slaapduur en slechte slaapkwaliteit: bijdragen aan chronische aandoeningen zoals obesitas, diabetes type 2, hart- en vaatziekten, chroni- sche pijn, chronisch vermoeidheidssyndroom, neurodegeneratieve ziekten en depressie. ⑤ \"Polysomnografische studies, die objectief parameters van de slaapfysiologie meten, toonden nadelige effecten aan van nachtelijk vliegtuiglawaai op de slaapduur en -kwaliteit. Dit ondersteunt de associaties tussen zelfge- rapporteerde slaapstoornissen en nachtelijk vliegtuiglawaai.\" ⑥ “Zelfs terwijl bloo",
-    "gepubliceerdOp": "2026-12-14T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:21:45.820Z",
-    "documentInhoudOpgehaald": true,
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, 0.4 dag(en) oud)"
+      "recency (+8, 0.2 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -109,30 +60,48 @@
     "bronId": "hhnk-nieuws",
     "bronNaam": "Hoogheemraadschap Hollands Noorderkwartier — Nieuws",
     "categorie": "lokaal",
-    "titel": "‘Vergeten Waterverhalen’ van de Vrienden van de Hondsbossche",
-    "url": "https://www.hhnk.nl/vergeten-waterverhalen-van-de-vrienden-van-de-hondsbossche",
-    "samenvatting": "Het boek ‘Vergeten waterverhalen’ bevat ruim veertig verhalen over de ‘natte’ geschiedenis van Alkmaar en een groot deel van Noord-Holland.",
+    "titel": "Update beveiligingsincident: mijnHHNK weer beschikbaar",
+    "url": "https://www.hhnk.nl/update-beveiligingsincident-mijnhhnk-weer-beschikbaar",
+    "samenvatting": "MijnHHNK is weer beschikbaar. U kunt weer inloggen om uw belastingzaken online te regelen.",
     "gepubliceerdOp": "2026-12-14T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:14.094Z",
-    "score": 8,
+    "opgehaaldOp": "2026-12-15T15:17:32.855Z",
+    "score": 9,
     "scoreToelichting": [
-      "recency (+8, 0.4 dag(en) oud)"
+      "afwijking (+3)",
+      "recency (+6, 1.6 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Kerstavond in De Zeskanter",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerstavond-in-de-zeskanter/",
+    "titel": "Omgevingsvisie vastgesteld",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Omgevingsvisie_vastgesteld",
+    "samenvatting": "Provinciale Staten hebben de Omgevingsvisie Noord-Holland tijdens de vergadering van 14 december vastgesteld. Een belangrijk moment voor Noord-Holland. De visie geeft richting aan de toekomstige keuzes voor de leefomgeving. Denk aan wonen, bereikbaarheid, natuur, economie en klimaat.",
+    "gepubliceerdOp": "2026-12-15T13:12:47.000Z",
+    "opgehaaldOp": "2026-12-15T15:17:33.818Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.1 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "zaanstad-hoorzittingen",
+    "bronNaam": "zaanstad-hoorzittingen",
+    "categorie": "lokaal",
+    "titel": "2027-01-19 Dinsdag 19 januari 2027 om 18:30 uur - Omgevingsvergunning O2026056368 vergroten van dakkapel voorzijde woning Frans Halsstraat 27 Zaandam - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
+    "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366745",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-14T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.435Z",
+    "gepubliceerdOp": "2027-01-19T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-15T15:17:42.114Z",
     "score": 8,
     "scoreToelichting": [
-      "recency (+8, 0.4 dag(en) oud)"
+      "belang (+4)",
+      "nabijheid (+4)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
@@ -141,111 +110,64 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Kerstconcert Zaans Symfonie Orkest",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerstconcert-zaans-symfonie-orkest/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-15T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.436Z",
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, evenement over 0.6 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Vonk debat: Is cultuur een katalysator voor de stad?",
-    "url": "https://waarheen.deorkaan.nl/agenda/vonk-debat-is-cultuur-een-katalysator-voor-de-stad/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-15T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.436Z",
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, evenement over 0.6 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Kerststukjes maken bij De Bovenkruier",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerststukjes-maken-bij-de-bovenkruier/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-15T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.437Z",
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, evenement over 0.6 dag(en))"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "We zijn toch familie",
-    "url": "https://waarheen.deorkaan.nl/agenda/we-zijn-toch-familie/",
+    "titel": "Kerstdiner in De Bovenkruier",
+    "url": "https://waarheen.deorkaan.nl/agenda/kerstdiner-in-de-bovenkruier-2/",
     "samenvatting": "",
     "gepubliceerdOp": "2026-12-16T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.437Z",
-    "score": 7,
+    "opgehaaldOp": "2026-12-15T15:17:58.881Z",
+    "score": 8,
     "scoreToelichting": [
-      "recency (+7, evenement over 1.6 dag(en))"
+      "recency (+8, evenement over 0.4 dag(en))"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "nh-actueel",
+    "bronNaam": "Provincie Noord-Holland — Actueel",
     "categorie": "lokaal",
-    "titel": "Draagkracht",
-    "url": "https://waarheen.deorkaan.nl/agenda/draagkracht/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-16T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.437Z",
-    "score": 7,
+    "titel": "Aangepaste vaartijden pont Westeinde en ‘t Schouw rond feestdagen",
+    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Aangepaste_vaartijden_pont_Westeinde_en_t_Schouw_rond_feestdagen",
+    "samenvatting": "Gaat u rond de feestdagen met Pont Westeinde of Pont ’t Schouw? Houd dan rekening met aangepaste vaartijden rond de kerst, oudejaarsdag en nieuwjaarsdag.",
+    "gepubliceerdOp": "2026-12-11T14:56:52.000Z",
+    "opgehaaldOp": "2026-12-15T15:17:33.818Z",
+    "score": 5,
     "scoreToelichting": [
-      "recency (+7, evenement over 1.6 dag(en))"
+      "voor het eerst (+2)",
+      "recency (+3, 4.0 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "zaanstad-hoorzittingen",
+    "bronNaam": "zaanstad-hoorzittingen",
     "categorie": "lokaal",
-    "titel": "Zaans Interkerkelijk Mannenkoor Kerstconcert",
-    "url": "https://waarheen.deorkaan.nl/agenda/zaans-interkerkelijk-mannenkoor-kerstconcert-2/",
+    "titel": "2027-01-25 Maandag 25 januari 2027 om 10:00 uur - Onjuist aangeboden afval locatie Houthavenkade te Zaandam - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
+    "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366772",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-16T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.438Z",
-    "score": 7,
+    "gepubliceerdOp": "2027-01-25T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-15T15:17:42.114Z",
+    "score": 4,
     "scoreToelichting": [
-      "recency (+7, evenement over 1.6 dag(en))"
+      "nabijheid (+4)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
+    "bronId": "ibabs-collegeberichten",
+    "bronNaam": "Zaanstad — Collegeberichten (iBabs)",
     "categorie": "lokaal",
-    "titel": "Amsterdam op stap",
-    "url": "https://waarheen.deorkaan.nl/agenda/amsterdam-op-stap-2/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-16T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-14T09:22:29.438Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, evenement over 1.6 dag(en))"
-    ],
+    "titel": "Kennisgeving Vertrek wethouder Saskia Groenewoud",
+    "itemId": "c31bd46c-c64b-416a-b159-4f3fb5a31139",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c31bd46c-c64b-416a-b159-4f3fb5a31139",
+    "samenvatting": "Kennisgeving — Hamming, J. — Ter kennisname",
+    "gepubliceerdOp": "2026-12-09T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-15T15:16:29.192Z",
+    "documentInhoudOpgehaald": false,
+    "score": 0,
+    "scoreToelichting": [],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   }
