@@ -1,16 +1,129 @@
 [
   {
-    "bronId": "zaandijk-leeft",
-    "bronNaam": "zaandijk-leeft",
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Lichtjesfeest Rooswijk",
-    "url": "https://zaandijkleeft.nl/lichtjesfeest-rooswijk-2/",
-    "samenvatting": "Een filmische impressie van het Lichtjesfeest op 11 december 2026.",
-    "gepubliceerdOp": "2026-12-19T17:29:13.000Z",
-    "opgehaaldOp": "2026-12-19T23:44:53.434Z",
+    "titel": "Kerst-Inn Westzaan: kerststallententoonstelling",
+    "url": "https://waarheen.deorkaan.nl/agenda/kerst-inn-westzaan-kerststallententoonstelling/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.506Z",
+    "score": 12,
+    "scoreToelichting": [
+      "nabijheid (+4)",
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "De Wonderlijke Wereld in het Zaans Cultuurhuis",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-wonderlijke-wereld-in-het-zaans-cultuurhuis/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.506Z",
     "score": 8,
     "scoreToelichting": [
-      "recency (+8, 0.3 dag(en) oud)"
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Festival of Lessons and Carols",
+    "url": "https://waarheen.deorkaan.nl/agenda/festival-of-lessons-and-carols/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.506Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Wens van het Licht",
+    "url": "https://waarheen.deorkaan.nl/agenda/wens-van-het-licht/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.506Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "De Zonnewende in het Koogerpark",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-zonnewende-in-het-koogerpark/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.507Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Koffie met... in de Bieb",
+    "url": "https://waarheen.deorkaan.nl/agenda/koffie-met-in-de-bieb-2/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.507Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Kerst orgelconcert bij kaarslicht",
+    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-21-kerst-orgelconcert-bij-kaarslicht/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.507Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.0 dag(en) oud)"
+    ],
+    "aiBeoordeling": null,
+    "aiFout": "Gemini HTTP 401"
+  },
+  {
+    "bronId": "WaarheenAgenda",
+    "bronNaam": "WaarheenAgenda",
+    "categorie": "lokaal",
+    "titel": "Zaanse Winter Experience",
+    "url": "https://waarheen.deorkaan.nl/agenda/zaanse-winter-experience/",
+    "samenvatting": "",
+    "gepubliceerdOp": "2026-12-21T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-21T00:14:05.507Z",
+    "score": 8,
+    "scoreToelichting": [
+      "recency (+8, 0.0 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
