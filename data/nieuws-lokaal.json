@@ -1,119 +1,35 @@
 [
   {
-    "bronId": "nh-actueel",
-    "bronNaam": "Provincie Noord-Holland — Actueel",
+    "bronId": "ibabs-ingekomen-stukken",
+    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
     "categorie": "lokaal",
-    "titel": "€ 45.000 beschikbaar voor groene vrijwilligersprojecten - Betrekken bij Groen Fonds 2027",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/45_000_beschikbaar_voor_groene_vrijwilligersprojecten_Betrekken_bij_Groen_Fonds_2027",
-    "samenvatting": "De provincie maakt met het Betrekken bij Groen Fonds jaarlijks € 45.000 beschikbaar voor groene vrijwilligersprojecten. Van 4 januari tot 4 februari 2027 kan elk initiatief een plan insturen en in aanmerking komen voor subsidie.",
-    "gepubliceerdOp": "2026-12-22T13:28:40.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:51.383Z",
-    "score": 11,
-    "scoreToelichting": [
-      "belang (+4)",
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "nh-actueel",
-    "bronNaam": "Provincie Noord-Holland — Actueel",
-    "categorie": "lokaal",
-    "titel": "N242 bij Winkel en Nieuwe Niedorp: omleiding van 4 op 5 januari",
-    "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N242_bij_Winkel_en_Nieuwe_Niedorp_omleiding_van_4_op_5_januari",
-    "samenvatting": "De N242 bij Winkel en Nieuwe Niedorp is in de avond en nacht van 4 op 5 januari 2027 op 2 plekken tijdelijk dicht. De provincie herstelt schade aan het asfalt.",
-    "gepubliceerdOp": "2026-12-21T13:43:29.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:51.383Z",
-    "score": 11,
+    "titel": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4 december 2026",
+    "itemId": "de2e7f44-82c2-4816-96fb-5b6b228bda5e",
+    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
+    "samenvatting": "Financiële voortgang 2026 Nieuw bestuur Kadernota 2028 In zijn vorige vergadering heeft het algemeen bestuur de nieuwe bestuurssamenstelling van het recreatieschap geformaliseerd. Daarbij is Julie van ’t Veer (Zaanstad) benoemd tot voorzitter van het algemeen en dagelijks bestuur en Roel Beems (Castricum) tot vicevoorzitter. Daarnaast zijn Aad Schoorl (Heemskerk) en Simon Twaalfhoven-Bakkum (Uitgeest) tot het dagelijks bestuur toegetreden. Op 4 december is daarnaast de heer Peter van Dorsten (Heiloo) toegetreden als lid van het algemeen bestuur. Het AB heeft de Najaarsnotitie 2026 vastgesteld. Hierin wordt gerapporteerd over de voortgang van de reguliere werkzaamheden, het begrote resultaat over 2026 en de belangrijkste ontwikkelingen binnen het recreatieschap. Bestuursmededeling Voor raden en Staten na AB 4 december 2026 Bekijk de vergaderstukken De kadernota 2028 kent een meerjarenraming, echter wel in het licht van het voornemen tot opheffen. Naast het reguliere (en incidentele) dagelijkse beheer en (groot) onderhoud wordt er gewerkt aan het gecombineerde project 2 de Fase Natuurontwikkeling Saskerleidam en Vitaal Platteland (waterkwaliteit)-Dorregeest. Tegelijkertijd loopt er het bestuurlijk proces in het kader van het voornemen tot opheffing van het recreatieschap in zijn huidige vorm, met de daarbij behorende kosten. Deze opheffing is gebaseerd op de bestuursopdracht van 6 februari 2025: ”Procesinrichting onderzoek governance, kerntaken, financiën en organisatie van het recreatieschap Alkmaarder- en Uitgeestermeer”. De kadernota wordt voor zienswijze aangeboden aan de participanten. Stikstofgevoelige natuurlijke habitats Op 27 maart 2025 heeft de Provincie Noord-Holland de uitvoeringsregeling van het Subsidie Programma Natuur opengesteld. Deze regeling is opgezet ter ondersteuning van maatregelen die bijdragen aan het realiseren van een gunstige staat van instandhouding van stikstofgevoelige natuurlijke habitats en leefgebieden van soorten, zoals beschermd onder de Vogelrichtlijn en de Habitatrichtlijn. De subsidie is toegekend en ontvangen. De eerste werkzaamheden vonden in december plaats in de Dorregeesterpolder. Hierna volgen het eiland Saskerlei en het moerasbos Woudhaven. De subsidie biedt het RAUM de mogelijkheid om binnen de reguliere middelen herstelmaatregelen te treffen en gericht natuurbeheer uit te voeren. Proces governance c.q. opheffing In het kader van de voorgenomen opheffing van het recreatieschap in zijn huidige vorm zijn door een afvaardiging van het bestuur gesprekken gevoerd met organisaties welke de gebieden zouden kunnen gaan overnemen en beheren. Ook zijn er stappen gezet om het juridische en organisatorisch deel van de opheffing goed te borgen. Het vervolg richt zich op het op korte termijn inzichtelijk maken van de mogelijke scenario's, zodat het bestuur op basis daarvan keuzes kan maken. Sinds het aantreden van het huidige bestuur is het bestuur zeer regelmatig bijeengekomen om het proces te versnellen.",
+    "gepubliceerdOp": "2026-12-23T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-24T01:10:45.736Z",
+    "documentInhoudOpgehaald": true,
+    "score": 20,
     "scoreToelichting": [
       "afwijking (+3)",
-      "voor het eerst (+2)",
-      "recency (+6, 1.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "zaanstad-hoorzittingen",
-    "bronNaam": "zaanstad-hoorzittingen",
-    "categorie": "lokaal",
-    "titel": "2027-01-27 Woensdag 27 januari 2027 om 17:15 uur - Omgevingsvergunning verplaatsen en vernieuwen en vernieuwen van persfilters Lagendijk 5 te Koog aan - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
-    "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366915",
-    "samenvatting": "",
-    "gepubliceerdOp": "2027-01-27T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:56.603Z",
-    "score": 10,
-    "scoreToelichting": [
       "belang (+4)",
       "voor het eerst (+2)",
-      "nabijheid (+4)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-ingekomen-stukken",
-    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Nieuwsbrief december 2026",
-    "itemId": "3c0cdb48-639a-4e23-b0d6-48ba7ef8a48f",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3c0cdb48-639a-4e23-b0d6-48ba7ef8a48f",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-22T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:25.986Z",
-    "documentInhoudOpgehaald": false,
-    "score": 9,
-    "scoreToelichting": [
-      "voor het eerst (+2)",
+      "nabijheid (+4)",
       "recency (+7, 1.0 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
   },
   {
-    "bronId": "zaanstad-hoorzittingen",
-    "bronNaam": "zaanstad-hoorzittingen",
-    "categorie": "lokaal",
-    "titel": "2027-01-19 Dinsdag 19 januari 2027 om 13:15 uur - Verkeersbesluit 10054142 plaatsen laadpaal Zuideinde te Koog aan de Zaan - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
-    "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366907",
-    "samenvatting": "",
-    "gepubliceerdOp": "2027-01-19T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:56.602Z",
-    "score": 8,
-    "scoreToelichting": [
-      "belang (+4)",
-      "nabijheid (+4)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "zaanstad-hoorzittingen",
-    "bronNaam": "zaanstad-hoorzittingen",
-    "categorie": "lokaal",
-    "titel": "2027-01-27 Woensdag 27 januari 2027 om 18:15 uur - Last onder dwangsom bouwen zonder omgevingsvergunning Linnaeusstraat 110 te Zaandam - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
-    "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366916",
-    "samenvatting": "",
-    "gepubliceerdOp": "2027-01-27T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:56.603Z",
-    "score": 8,
-    "scoreToelichting": [
-      "belang (+4)",
-      "nabijheid (+4)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Wouter Harbers & Vocaal Kwartet Casuquo",
-    "url": "https://waarheen.deorkaan.nl/agenda/wouter-harbers-vocaal-kwartet-casuquo/",
+    "titel": "Kerstavond in de Jisper Kerk",
+    "url": "https://waarheen.deorkaan.nl/agenda/kerstavond-in-de-jisper-kerk/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-23T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:05:18.807Z",
+    "gepubliceerdOp": "2026-12-24T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-24T01:11:27.721Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.0 dag(en) oud)"
@@ -125,11 +41,11 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Popup Choir Christmas Singalong 2026",
-    "url": "https://waarheen.deorkaan.nl/agenda/popup-choir-christmas-singalong-2026/",
+    "titel": "Fakkeltocht tegen discriminatie",
+    "url": "https://waarheen.deorkaan.nl/agenda/fakkeltocht-tegen-discriminatie-2/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-23T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:05:18.807Z",
+    "gepubliceerdOp": "2026-12-24T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-24T01:11:27.721Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.0 dag(en) oud)"
@@ -141,11 +57,11 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Pippi en de piraten (6+)",
-    "url": "https://waarheen.deorkaan.nl/agenda/pippi-en-de-piraten-6/",
+    "titel": "Samen kerstavond vieren",
+    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-24-samen-kerstavond-vieren/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-23T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:05:18.807Z",
+    "gepubliceerdOp": "2026-12-24T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-24T01:11:27.721Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.0 dag(en) oud)"
@@ -157,11 +73,11 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Onder de kerstboom van het Honig Breethuis",
-    "url": "https://waarheen.deorkaan.nl/agenda/onder-de-kerstboom-van-het-honig-breethuis/",
+    "titel": "De Fabriek: A Talent For Murder met Kerstdiner",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-a-talent-for-murder-met-kerstdiner/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-23T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:05:18.807Z",
+    "gepubliceerdOp": "2026-12-24T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-24T01:11:27.721Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.0 dag(en) oud)"
@@ -173,64 +89,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Kerstliedjes zingen op de Fronik",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerstliedjes-zingen-op-de-fronik/",
+    "titel": "De Fabriek: Camembert met Kerstdiner",
+    "url": "https://waarheen.deorkaan.nl/agenda/de-fabriek-camembert-met-kerstdiner/",
     "samenvatting": "",
-    "gepubliceerdOp": "2026-12-23T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:05:18.807Z",
+    "gepubliceerdOp": "2026-12-24T00:00:00.000Z",
+    "opgehaaldOp": "2026-12-24T01:11:27.721Z",
     "score": 8,
     "scoreToelichting": [
       "recency (+8, 0.0 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "ibabs-ingekomen-stukken",
-    "bronNaam": "Zaanstad — Ingekomen stukken (iBabs)",
-    "categorie": "lokaal",
-    "titel": "Afschaffing 34% seniorenkorting per 1 januari 2027 – verzoek om actie en heroverweging",
-    "itemId": "3ad99e1b-a1b6-4604-b839-163f66a24e59",
-    "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3ad99e1b-a1b6-4604-b839-163f66a24e59",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-22T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:25.986Z",
-    "documentInhoudOpgehaald": false,
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 1.0 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "hhnk-nieuws",
-    "bronNaam": "Hoogheemraadschap Hollands Noorderkwartier — Nieuws",
-    "categorie": "lokaal",
-    "titel": "Uitvoeringsprogramma Uitvoering en Handhaving 2027 vastgesteld",
-    "url": "https://www.hhnk.nl/uitvoeringsprogramma-uitvoering-en-handhaving-2027-vastgesteld",
-    "samenvatting": "Ons dagelijks bestuur heeft het U&H-uitvoeringsprogramma 2027 vastgesteld. Hierin staat welke controles en handhavingstaken wij in 2027 uitvoeren.",
-    "gepubliceerdOp": "2026-12-22T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:50.839Z",
-    "score": 7,
-    "scoreToelichting": [
-      "recency (+7, 1.0 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "zaanstad-hoorzittingen",
-    "bronNaam": "zaanstad-hoorzittingen",
-    "categorie": "lokaal",
-    "titel": "2027-01-22 Vrijdag 22 januari 2027 om 10:15 uur - Last onder dwangsom plaatsen (fietsen) hok in voortuin Soldaatje 18 te Krommenie - Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
-    "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366908",
-    "samenvatting": "",
-    "gepubliceerdOp": "2027-01-22T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-23T01:03:56.603Z",
-    "score": 4,
-    "scoreToelichting": [
-      "nabijheid (+4)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
