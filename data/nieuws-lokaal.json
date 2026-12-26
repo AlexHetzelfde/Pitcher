@@ -3,97 +3,14 @@
     "bronId": "WaarheenAgenda",
     "bronNaam": "WaarheenAgenda",
     "categorie": "lokaal",
-    "titel": "Feestelijke kerstviering in Zaandam",
-    "url": "https://waarheen.deorkaan.nl/agenda/2026-12-25-feestelijke-kerstviering-in-zaandam/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-25T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-25T01:05:25.155Z",
-    "score": 12,
-    "scoreToelichting": [
-      "nabijheid (+4)",
-      "recency (+8, 0.0 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "omgevingsdienstnoordzeekanaal",
-    "bronNaam": "omgevingsdienstnoordzeekanaal",
-    "categorie": "lokaal",
-    "titel": "Van aanvraag tot show: zo houden we vuurwerkshows veilig",
-    "url": "https://odnzkg.nl/nieuws/van-aanvraag-tot-show-zo-houden-we-vuurwerkshows-veilig/",
-    "samenvatting": "Rond de jaarwisseling worden op verschillende locaties in Noord-Holland professionele vuurwerkshows georganiseerd. Achter zo'n vuurwerkshow gaat een uitgebreide voorbereiding schuil, waarbij veiligheid centraal staat. De Omgevingsdienst Noordzeekanaalgebied is namens de provincie Noord-Holland verantwoordelijk voor het verlenen van ontbrandingstoestemming voor professionele vuurwerkshows binnen haar werkgebied en houdt toezicht op de naleving van de regels. The post Van aanvraag tot show: zo houden we vuurwerkshows veilig appeared first on Omgevingsdienst Noordzeekanaalgebied.",
-    "gepubliceerdOp": "2026-12-24T08:03:52.000Z",
-    "opgehaaldOp": "2026-12-25T01:05:23.627Z",
-    "score": 10,
-    "scoreToelichting": [
-      "afwijking (+3)",
-      "recency (+7, 0.7 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "zaansche-molen",
-    "bronNaam": "De Zaansche Molen — Nieuws",
-    "categorie": "lokaal",
-    "titel": "Informatiebijeenkomst nieuw te vormen team verfmolen De Kat",
-    "url": "https://www.zaanschemolen.nl/informatiebijeenkomst-verfmolen-de-kat/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-24T14:07:26.000Z",
-    "opgehaaldOp": "2026-12-25T01:04:46.406Z",
-    "score": 9,
-    "scoreToelichting": [
-      "voor het eerst (+2)",
-      "recency (+7, 0.5 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Kerstexpositie",
-    "url": "https://waarheen.deorkaan.nl/agenda/kerstexpositie/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-25T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-25T01:05:25.154Z",
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, 0.0 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Eindejaars Plantenjacht 2026",
-    "url": "https://waarheen.deorkaan.nl/agenda/eindejaars-plantenjacht-2026/",
-    "samenvatting": "",
-    "gepubliceerdOp": "2026-12-25T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-25T01:05:25.155Z",
-    "score": 8,
-    "scoreToelichting": [
-      "recency (+8, 0.0 dag(en) oud)"
-    ],
-    "aiBeoordeling": null,
-    "aiFout": "Gemini HTTP 401"
-  },
-  {
-    "bronId": "WaarheenAgenda",
-    "bronNaam": "WaarheenAgenda",
-    "categorie": "lokaal",
-    "titel": "Celtic Steps",
-    "url": "https://waarheen.deorkaan.nl/agenda/celtic-steps/",
+    "titel": "Excursie vaartocht ‘Uitwaaien op tweede kerstdag’",
+    "url": "https://waarheen.deorkaan.nl/agenda/excursie-vaartocht-uitwaaien-op-tweede-kerstdag-2/",
     "samenvatting": "",
     "gepubliceerdOp": "2026-12-26T00:00:00.000Z",
-    "opgehaaldOp": "2026-12-25T01:05:25.155Z",
-    "score": 7,
+    "opgehaaldOp": "2026-12-26T00:55:59.261Z",
+    "score": 8,
     "scoreToelichting": [
-      "recency (+7, evenement over 1.0 dag(en))"
+      "recency (+8, 0.0 dag(en) oud)"
     ],
     "aiBeoordeling": null,
     "aiFout": "Gemini HTTP 401"
